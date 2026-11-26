@@ -20,3 +20,23 @@ body {
   max-width: 1200px;
   margin: 0 auto;
 }
+.actions {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.actions button {
+  background-color: #1059c7; /* لون مطابق لتنسيقات React/Canva */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.actions button:hover {
+  background-color: #535bf2; /* يتغير اللون قليلاً عند مرور الماوس */
+}
